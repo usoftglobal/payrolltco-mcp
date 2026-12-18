@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.usoftglobal/payrolltco-mcp",
+  "title": "PayrollTCO US Employer Tax & Payroll SaaS Cost MCP",
+  "description": "Calculate 2026-2027 US employer payroll taxes (FICA, FUTA, 50-state + DC SUTA, PFML/SDI, Workers' Comp), compare payroll SaaS TCO (Gusto, Rippling, ADP Run, Deel, QuickBooks, OnPay), and model W-2 vs. 1099 break-even.",
+  "version": "1.0.0",
+  "websiteUrl": "https://payrolltco.com",
+  "repository": {
+    "url": "https://github.com/usoftglobal/payrolltco-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "payrolltco-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

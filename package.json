@@ -1,0 +1,59 @@
+{
+  "name": "payrolltco-mcp",
+  "version": "1.0.0",
+  "description": "Open-source CLI and MCP server for US employer payroll tax (FICA, FUTA, 50-state + DC SUTA, PFML/SDI) and payroll SaaS TCO comparison (Gusto, Rippling, ADP Run, Deel, QuickBooks, OnPay, Square). Backed by PayrollTCO.com.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "payrolltco-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "server.json"
+  ],
+  "mcpName": "io.github.usoftglobal/payrolltco-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "payrolltco",
+    "payroll-tax",
+    "fica",
+    "futa",
+    "suta",
+    "employer-cost",
+    "gusto",
+    "rippling",
+    "adp",
+    "deel",
+    "w2-vs-1099",
+    "cli"
+  ],
+  "homepage": "https://payrolltco.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usoftglobal/payrolltco-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/usoftglobal/payrolltco-mcp/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/cli.js mcp"
+  }
+}
