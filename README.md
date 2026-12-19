@@ -1,5 +1,7 @@
 # `payrolltco-mcp`
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-usoftglobal-payrolltco-mcp-8d94595a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-usoftglobal-payrolltco-mcp-8d94595a)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org)
 
